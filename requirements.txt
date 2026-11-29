@@ -3,3 +3,5 @@ pandas
 pillow
 pytesseract
 scikit-learn
+torch
+torchvision
