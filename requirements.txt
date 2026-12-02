@@ -3,5 +3,8 @@ pandas
 pillow
 pytesseract
 scikit-learn
+joblib
 torch
 torchvision
+streamlit>=1.40
+pypdfium2
